@@ -1,6 +1,6 @@
 {
     "name": "packet-forwarder-json-builder",
-    "version": "2.0.27",
+    "version": "3.0.0",
     "description": "Build JSON packet forwarder messages (rxpk) for uplink and join-request",
     "main": "lib/index.js",
     "scripts": {
@@ -20,7 +20,7 @@
     "author": "Antonio Bustos <antoniobusrod@gmail.com>",
     "license": "MIT",
     "engines": {
-        "node": ">=18"
+        "node": ">=20"
     },
     "repository": {
         "type": "git",
@@ -36,8 +36,12 @@
         "lora-packet": "^0.8.25"
     },
     "overrides": {
-        "serialize-javascript": "^7.0.5",
+        "serialize-javascript": "^7.1.3",
         "js-yaml": "^4.2.0",
-        "diff": "^8.0.3"
+        "diff": "^8.0.3",
+        "glob": "^14.0.6",
+        "mocha": {
+            "minimatch": "^11.0.8"
+        }
     }
 }
