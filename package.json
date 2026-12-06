@@ -24,7 +24,7 @@
     },
     "repository": {
         "type": "git",
-        "url": "https://github.com/antoniobusrod/packet-forwarder-json-builder.git"
+        "url": "git+https://github.com/antoniobusrod/packet-forwarder-json-builder.git"
     },
     "devDependencies": {
         "chai": "4.3.7",
@@ -43,5 +43,8 @@
         "mocha": {
             "minimatch": "^11.0.8"
         }
-    }
+    },
+    "files": [
+        "lib"
+    ]
 }
